@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Creative Portfolio</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+  body {
+    background: #f5f3ff;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  .navbar {
+    padding: 15px 0;
+  }
+
+  .nav-link {
+    color: #555 !important;
+    margin: 0 10px;
+  }
+
+  .hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+  }
+
+  h1 {
+    font-size: 60px;
+    font-weight: 800;
+  }
+
+  span {
+    color: #ff4d6d;
+  }
+
+  .btn-main {
+    background: #ff4d6d;
+    color: white;
+    border-radius: 30px;
+    padding: 10px 20px;
+  }
+
+  .btn-outline {
+    border: 2px solid #ff4d6d;
+    color: #ff4d6d;
+    border-radius: 30px;
+    padding: 10px 20px;
+  }
+
+  section {
+    padding: 80px 0;
+  }
+
+  .card {
+    border: none;
+    border-radius: 15px;
+    transition: 0.3s;
+  }
+
+  .card:hover {
+    transform: translateY(-10px);
+  }
+
+  footer {
+    background: #222;
+    color: white;
+    padding: 20px;
+    text-align: center;
+  }
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">MyPortfolio</a>
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+      ☰
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About Me</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HOME -->
+<section id="home" class="hero container">
+  <div class="row align-items-center">
+
+    <div class="col-md-6">
+      <h1>Hello!<br>I'm <span>Yuok Molin</span></h1>
+      <p>Creative Developer & Digital Artist</p>
+
+      <a href="#projects" class="btn btn-main me-2">See My Work</a>
+      <a href="#contact" class="btn btn-outline">Contact Me</a>
+    </div>
+
+    <div class="col-md-6 text-center">
+      <img src="image3.jpg" class="img-fluid" alt="character">
+    </div>
+
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="container text-center">
+  <h2 class="mb-4">About Me</h2>
+  <p>
+    I’m a creative developer who loves building cute, modern websites and digital art.
+    I enjoy combining design and coding to create unique experiences.
+  </p>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="bg-light">
+  <div class="container">
+    <h2 class="text-center mb-5">Projects</h2>
+
+    <div class="row">
+      <div class="col-md-4">
+        <div class="card p-3">
+          <h5>Project 1</h5>
+          <p>I am a dedicated web developer with a strong focus on building responsive, user-centered websites. This portfolio highlights my technical skills, projects, and commitment to delivering high-quality digital solutions.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card p-3">
+          <h5>Project 2</h5>
+          <p>As a web developer, I am committed to crafting clean, functional, and responsive web interfaces. This portfolio demonstrates my capabilities, projects, and continuous growth in the field of web development.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card p-3">
+          <h5>Project 3</h5>
+          <p>This portfolio presents my work as a web developer, showcasing my ability to design and develop efficient, modern, and scalable web applications using current technologies.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="container text-center">
+  <h2 class="mb-4">Contact</h2>
+  <p>Email: sopheamolin@gmail.com</p>
+  <p>Phone: +855 8989 8808</p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
